@@ -1,0 +1,11 @@
+{
+  "name": "mcp-debugger",
+  "version": "0.1.0",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "mcp-debugger": {
+      "command": "mcp-debugger",
+      "description": "A MCP server to DAP client"
+    }
+  }
+}
